@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GROWTRACK GARDEN — Explore the Green World | SMK Negeri 1 Adiwerna</title>
+<meta name="description" content="Ensiklopedia digital tanaman taman sekolah Gelora Hijau, SMK Negeri 1 Adiwerna, Kelas X TJKT-4, Area Ruang PIPAS.">
+<meta property="og:title" content="GROWTRACK GARDEN — Explore the Green World">
+<meta property="og:description" content="Every leaf has a story. Every garden has a purpose.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#06130F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌿%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#06130F;--bg2:#0B1D16;--panel:#10271D;--em:#0F8B5F;--lime:#C5F36B;--tx:#F3F7EF;--tx2:#A3B5A8;--r:24px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--lime)}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.wrap{max-width:1150px;margin:auto;padding:0 20px}
+section{padding:90px 0;position:relative}
+.eyebrow{color:var(--lime);letter-spacing:.2em;font-size:.75rem;font-weight:700;text-transform:uppercase}
+h2{font-size:clamp(2rem,6vw,4rem);line-height:1.05;letter-spacing:-.03em;margin:10px 0 18px}
+.lead{color:var(--tx2);max-width:60ch}
+.glow{position:fixed;border-radius:50%;filter:blur(110px);opacity:.28;pointer-events:none;z-index:0;animation:fl 14s ease-in-out infinite alternate}
+.g1{width:420px;height:420px;background:var(--em);top:-100px;left:-120px}
+.g2{width:340px;height:340px;background:var(--lime);opacity:.12;bottom:-80px;right:-100px;animation-delay:-6s}
+@keyframes fl{to{transform:translate(60px,50px) scale(1.15)}}
+main,header,footer{position:relative;z-index:1}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(6,19,15,.75);backdrop-filter:blur(14px);border-bottom:1px solid rgba(197,243,107,.1)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;letter-spacing:.08em;text-decoration:none;color:var(--tx);font-size:.9rem}
+.logo b{color:var(--lime)}
+.links{display:flex;gap:6px;list-style:none}
+.links a{color:var(--tx2);text-decoration:none;padding:8px 14px;border-radius:99px;font-size:.88rem}
+.links a:hover,.links a.on{color:var(--bg);background:var(--lime)}
+.burger{display:none;background:none;border:1px solid var(--tx2);border-radius:10px;padding:8px 12px}
+@media(max-width:760px){.burger{display:block}.links{position:absolute;top:60px;left:0;right:0;flex-direction:column;background:var(--bg2);padding:12px 20px;display:none}.links.open{display:flex}.links a{display:block;padding:14px}}
+.hero{min-height:100svh;display:flex;align-items:center;padding:110px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2.6rem,10vw,6.5rem);line-height:.95;letter-spacing:-.04em;font-weight:900}
+.hero h1 span{background:linear-gradient(90deg,var(--lime),var(--em));-webkit-background-clip:text;background-clip:text;color:transparent;display:block}
+.tag{font-size:clamp(1.2rem,3vw,1.8rem);margin:18px 0 8px;font-weight:700}
+.quote{font-style:italic;color:var(--lime);margin-bottom:14px}
+.ids{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.pill{border:1px solid rgba(197,243,107,.35);padding:6px 14px;border-radius:99px;font-size:.78rem;letter-spacing:.1em}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:14px 26px;border-radius:99px;border:1px solid var(--lime);text-decoration:none;font-weight:700;min-height:48px;display:inline-flex;align-items:center;background:none;color:var(--lime)}
+.btn.p{background:var(--lime);color:var(--bg);box-shadow:0 0 30px rgba(197,243,107,.35)}
+.btn:hover{transform:translateY(-2px)}
+.hero-img{aspect-ratio:4/5;border-radius:40px 120px 40px 120px;overflow:hidden;background:linear-gradient(135deg,var(--em),var(--bg2));position:relative;box-shadow:0 0 80px rgba(15,139,95,.4);animation:bob 7s ease-in-out infinite alternate}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+@keyframes bob{to{transform:translateY(-14px) rotate(1deg)}}
+.leaf{position:absolute;font-size:2rem;animation:bob 5s ease-in-out infinite alternate;opacity:.7}
+.scroll{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);color:var(--tx2);font-size:.7rem;letter-spacing:.2em;text-align:center}
+.scroll i{display:block;width:2px;height:34px;margin:8px auto 0;background:linear-gradient(var(--lime),transparent);animation:sc 1.6s infinite}
+@keyframes sc{50%{transform:scaleY(.4);transform-origin:top}}
+.rv{opacity:0;transform:translateY(30px);transition:.8s}
+.rv.in{opacity:1;transform:none}
+.story{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 20px 30px;margin:0 -20px}
+.sc{flex:0 0 min(320px,82vw);scroll-snap-align:center;border-radius:var(--r);padding:28px;min-height:380px;display:flex;flex-direction:column;justify-content:space-between;transition:.4s}
+.sc:hover{transform:translateY(-8px) rotate(-1deg)}
+.sc:nth-child(1){background:linear-gradient(160deg,var(--em),var(--bg2))}
+.sc:nth-child(2){background:var(--lime);color:var(--bg)}
+.sc:nth-child(3){background:linear-gradient(200deg,var(--panel),var(--em))}
+.sc:nth-child(4){background:var(--panel);border:1px solid var(--lime)}
+.sc:nth-child(5){background:linear-gradient(20deg,var(--lime),var(--em));color:var(--bg)}
+.sc small{font-weight:800;letter-spacing:.15em;font-size:.75rem}
+.sc .n{font-size:5.5rem;font-weight:900;line-height:1;letter-spacing:-.05em}
+.sc p{font-size:.95rem}
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}
+.search{flex:1 1 260px;background:var(--panel);border:1px solid rgba(197,243,107,.25);border-radius:99px;padding:14px 22px;color:var(--tx);font:inherit;min-height:48px}
+.chip{background:var(--panel);border:1px solid rgba(197,243,107,.25);border-radius:99px;padding:10px 18px;min-height:44px}
+.chip.on{background:var(--lime);color:var(--bg);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.card{background:var(--panel);border-radius:var(--r);overflow:hidden;cursor:pointer;border:1px solid rgba(197,243,107,.1);transition:.4s;text-align:left;padding:0;display:block;width:100%}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 60px rgba(15,139,95,.35);border-color:var(--lime)}
+.ph{aspect-ratio:4/3;background:linear-gradient(135deg,var(--em),var(--bg2));display:grid;place-items:center;font-size:3.5rem;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.card:hover .ph img{transform:scale(1.08)}
+.cb{padding:18px 20px 22px}
+.cb h3{font-size:1.35rem}
+.cb em{color:var(--lime);font-size:.85rem;display:block;margin-bottom:6px}
+.cb p{color:var(--tx2);font-size:.9rem}
+.cb .more{display:inline-block;margin-top:12px;color:var(--lime);font-weight:700;font-size:.85rem}
+.empty{text-align:center;padding:50px;color:var(--tx2);display:none}
+.empty b{font-size:3rem;display:block}
+.care-sel,.care-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:10px}
+.ci{background:var(--panel);border-radius:var(--r);padding:24px;border-left:4px solid var(--lime)}
+.ci h3{margin-bottom:8px}.ci p{color:var(--tx2);font-size:.95rem}
+.about{background:var(--bg2);border-radius:40px;padding:clamp(28px,6vw,70px);background-image:radial-gradient(circle at 90% 10%,rgba(197,243,107,.18),transparent 40%)}
+.about h2 span{color:var(--lime)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:28px}
+.facts div{border:1px solid rgba(197,243,107,.25);border-radius:18px;padding:16px}
+.facts small{color:var(--tx2);display:block;font-size:.7rem;letter-spacing:.12em}
+footer{padding:40px 0;text-align:center;color:var(--tx2);font-size:.85rem;border-top:1px solid rgba(197,243,107,.1)}
+.modal{position:fixed;inset:0;z-index:100;background:rgba(3,10,7,.85);backdrop-filter:blur(8px);display:none;overflow-y:auto;padding:16px}
+.modal.open{display:block}
+.mb{max-width:880px;margin:20px auto;background:var(--bg2);border-radius:30px;border:1px solid rgba(197,243,107,.2);overflow:hidden;animation:pop .4s}
+@keyframes pop{from{opacity:0;transform:translateY(40px)}}
+.mh{padding:28px 26px;background:linear-gradient(135deg,var(--em),var(--bg2));position:relative}
+.mh h2{margin:6px 0}
+.mh .sci{font-style:italic;color:var(--lime)}
+.x{position:sticky;top:10px;float:right;margin:10px;z-index:5;width:48px;height:48px;border-radius:50%;border:none;background:var(--lime);color:var(--bg);font-size:1.4rem;font-weight:900}
+.mc{padding:10px 26px 30px}
+details{border-bottom:1px solid rgba(197,243,107,.15);padding:6px 0}
+summary{cursor:pointer;padding:16px 0;font-weight:800;letter-spacing:.06em;list-style:none;display:flex;justify-content:space-between;min-height:48px;align-items:center}
+summary::after{content:"+";color:var(--lime);font-size:1.4rem}
+details[open] summary::after{content:"–"}
+summary::-webkit-details-marker{display:none}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 24px;padding-bottom:14px}
+.dl p{color:var(--tx2);font-size:.93rem}.dl p b{color:var(--tx);display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
+.warn{background:rgba(255,120,80,.12);border:1px solid #ff8a5c;border-radius:16px;padding:14px 16px;margin-bottom:14px;color:#ffd9cc}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;padding-bottom:14px}
+.gal figure{background:var(--panel);border-radius:16px;overflow:hidden;font-size:.7rem;color:var(--tx2)}
+.gal img{aspect-ratio:1;width:100%;object-fit:cover;background:var(--panel)}
+.gal figcaption{padding:8px 10px}
+.note{font-size:.8rem;color:var(--tx2);padding-bottom:10px}
+#top{position:fixed;right:18px;bottom:18px;z-index:40;width:48px;height:48px;border-radius:50%;border:none;background:var(--lime);color:var(--bg);font-weight:900;display:none}
+#top.show{display:block}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div>
+<nav aria-label="Navigasi utama"><div class="wrap">
+<a class="logo" href="#home">GROW<b>TRACK</b> GARDEN</a>
+<button class="burger" id="bg" aria-label="Buka menu" aria-expanded="false">☰</button>
+<ul class="links" id="lk">
+<li><a href="#home">Home</a></li><li><a href="#story">Story</a></li><li><a href="#collection">Collection</a></li><li><a href="#care">Care</a></li><li><a href="#about">About</a></li>
+</ul></div></nav>
+
+<header id="home" class="hero">
+<span class="leaf" style="top:14%;left:4%">🍃</span><span class="leaf" style="bottom:18%;right:6%;animation-delay:-2s">🌿</span>
+<div class="wrap">
+<div>
+<p class="eyebrow">Digital Plant Encyclopedia</p>
+<h1>GROWTRACK <span>GARDEN</span></h1>
+<p class="tag">Explore the Green World.</p>
+<p class="quote">“Every leaf has a story. Every garden has a purpose.”</p>
+<p class="lead">Sebuah perjalanan mengenal kehidupan tanaman, memahami karakteristiknya, dan merawat ruang hijau di lingkungan sekolah.</p>
+<div class="ids"><span class="pill">GELORA HIJAU · X TJKT-4</span><span class="pill">AREA RUANG PIPAS</span></div>
+<div class="btns"><a class="btn p" href="#story">Explore the Garden</a><a class="btn" href="#collection">Discover the Collection</a></div>
+</div>
+<div class="hero-img" id="heroImg" role="img" aria-label="Foto referensi tanaman koleksi taman"><div class="ph">🌿</div></div>
+</div>
+<div class="scroll">SCROLL<i></i></div>
+</header>
+
+<main>
+<section id="story"><div class="wrap">
+<p class="eyebrow rv">Wrapped Experience</p>
+<h2 class="rv">YOUR GARDEN,<br>YOUR STORY.</h2>
+<div class="story rv" tabindex="0" aria-label="Kartu cerita, geser ke samping">
+<article class="sc"><small>01 — THE COLLECTION</small><div class="n" data-c="4">0</div><p>tanaman menjadi bagian dari koleksi Growtrack Garden.</p></article>
+<article class="sc"><small>02 — THE CHARACTER</small><div class="n" data-c="4">0</div><p>bentuk, karakteristik, dan kebutuhan berbeda. Setiap tanaman punya cerita sendiri.</p></article>
+<article class="sc"><small>03 — THE GREEN SPACE</small><div class="n" data-c="1">0</div><p>Area Ruang PIPAS, bagian dari gerakan Gelora Hijau.</p></article>
+<article class="sc"><small>04 — THE PURPOSE</small><div class="n" data-c="3">0</div><p>langkah: mengenal, memahami, dan merawat lingkungan.</p></article>
+<article class="sc"><small>05 — THE DISCOVERY</small><div class="n" data-c="10">0</div><p>bagian informasi botani di setiap tanaman menanti untuk dijelajahi.</p></article>
+</div></div></section>
+
+<section id="collection"><div class="wrap">
+<p class="eyebrow rv">The Living Collection</p>
+<h2 class="rv">Empat tanaman,<br>empat karakter.</h2>
+<div class="tools rv">
+<input class="search" id="q" type="search" placeholder="Cari nama lokal atau nama ilmiah…" aria-label="Cari tanaman">
+</div>
+<div class="care-sel" id="chips" role="group" aria-label="Filter kategori"></div>
+<div class="grid" id="grid"></div>
+<div class="empty" id="empty"><b>🥀</b>Tidak ada tanaman yang cocok. Coba kata kunci lain atau pilih “Semua”.</div>
+<p class="note" style="margin-top:18px">Foto adalah <b>foto referensi spesies</b> dari Wikimedia Commons (bukan dokumentasi tanaman sekolah), dimuat saat online dengan atribusi dan lisensi di detail tanaman.</p>
+</div></section>
+
+<section id="care"><div class="wrap">
+<p class="eyebrow rv">Care Knowledge</p>
+<h2 class="rv">Cara merawat,<br>per tanaman.</h2>
+<div class="care-sel" id="cs" role="group" aria-label="Pilih tanaman"></div>
+<div class="care-tabs" id="ct" role="group" aria-label="Pilih topik"></div>
+<div class="cg" id="cg" aria-live="polite"></div>
+</div></section>
+
+<section id="about"><div class="wrap"><div class="about rv">
+<p class="eyebrow">About the Garden</p>
+<h2>GROWTRACK <span>GARDEN</span></h2>
+<p class="lead">Website ini adalah media informasi digital untuk memperkenalkan koleksi tanaman dan mendukung kepedulian terhadap lingkungan sekolah. Pengunjung dapat mengaksesnya dari HP kapan saja untuk mengenal setiap tanaman di taman.</p>
+<div class="facts">
+<div><small>PROGRAM</small>GELORA HIJAU</div><div><small>SEKOLAH</small>SMK Negeri 1 Adiwerna</div><div><small>PENGELOLA</small>Kelas X TJKT-4</div><div><small>LOKASI</small>AREA RUANG PIPAS</div>
+</div></div></div></section>
+</main>
+
+<footer><div class="wrap">GROWTRACK GARDEN · GELORA HIJAU · SMK Negeri 1 Adiwerna<br>X TJKT-4 · 2026/2027</div></footer>
+
+<button id="top" aria-label="Kembali ke atas">↑</button>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mb" id="mb"></div></div>
+
+<script>
+const P=[
+{id:"pucuk",cat:"Semak & Pagar",emoji:"🌱",loc:"Pucuk Merah",sci:"Syzygium myrtifolium",au:"Walp.",other:"Red tops, red shoot (sinonim hortikultura: Syzygium oleana)",fam:"Myrtaceae",gen:"Syzygium",
+cls:["Plantae","Magnoliophyta (Tracheophyta)","Magnoliopsida","Myrtales","Myrtaceae","Syzygium","S. myrtifolium"],
+short:"Semak/pohon kecil dengan pucuk daun muda berwarna merah menyala, populer sebagai pagar hidup.",
+desc:[["Gambaran umum","Tanaman berkayu dari famili jambu-jambuan yang sangat populer sebagai tanaman hias pagar dan pembatas."],["Karakteristik","Bercabang rapat, mudah dibentuk dengan pemangkasan, membentuk tajuk padat."],["Daun","Lanset memanjang, tunggal, berhadapan, permukaan licin mengilap."],["Warna daun","Daun muda merah hingga merah jambu, berubah hijau tua saat dewasa."],["Batang","Berkayu, tegak, bercabang banyak."],["Akar","Sistem akar tunggang berkayu (perlu verifikasi untuk tanaman dalam pot)."],["Bunga","Kecil, putih krem, berbenang sari banyak seperti ciri Myrtaceae; buah kecil."],["Pembeda","Pucuk merah mencolok. Sering tertukar dengan kayu manis; bedakan dengan mencium aroma daun."]],
+origin:[["Daerah asal","Asia Tenggara (wilayah Malesia). Verifikasi rincian negara di POWO/Kew."],["Habitat alami","Hutan dataran rendah tropis."],["Persebaran sekarang","Ditanam luas di daerah tropis sebagai tanaman hias, termasuk Indonesia."],["Lingkungan cocok","Tanah gembur lembap, terang penuh."],["Iklim","Tropis lembap, suhu hangat sepanjang tahun."]],
+ben:[["Ekologis","Tajuk rapat memberi naungan, peneduh mikro, dan tempat bertengger serangga kecil serta burung."],["Fungsi taman","Pagar hidup, pembatas area, aksen warna, mudah dibentuk topiary."],["Edukasi","Contoh tanaman dengan pigmen antosianin pada daun muda."],["Catatan","Klaim kesehatan/obat belum dijadikan rekomendasi di website ini."]],
+grow:[["Pola","Tumbuh tegak bercabang, tunas baru terus muncul setelah dipangkas."],["Kecepatan","Sedang."],["Kondisi optimal","Sinar matahari penuh, tanah subur dan lembap."],["Ukuran dewasa (referensi)","Dapat mencapai beberapa meter bila tidak dipangkas; di pagar umumnya dijaga 1–2 m. Perlu verifikasi."],["Faktor","Cahaya (pucuk merah makin pekat di tempat terang), air, pemangkasan, pupuk."]],
+care:{sun:"Sinar matahari penuh (6+ jam) agar pucuk merah maksimal; teduh membuat daun cenderung hijau.",water:"Siram 1–2 kali sehari saat tanaman muda/kemarau; kurangi saat hujan. Tanah lembap, tidak tergenang.",soil:"Tanah gembur kaya humus, drainase baik, pH sedikit asam–netral.",fert:"Pupuk kandang/kompos tiap 2–3 bulan atau NPK seimbang dosis sesuai label; tabur melingkar di sekitar tajuk, jangan menempel batang.",prune:"Pangkas rutin 1–2 bulan sekali untuk membentuk pagar dan merangsang pucuk merah baru.",prop:"Stek batang atau cangkok. Biji juga memungkinkan namun lebih lambat.",plant:"Gali lubang 2x ukuran akar, campur tanah dan kompos, tanam sejajar permukaan tanah, siram. Jarak pagar sekitar 30–50 cm (sesuaikan).",health:"Hama umum: ulat daun, kutu putih, kutu daun, tungau. Gangguan: bercak daun akibat jamur. Gejala awal: daun berlubang, bercak, lengket. Cegah dengan pemangkasan rutin dan sirkulasi udara; bersihkan manual atau semprot air sabun ringan. Diagnosis tanaman taman perlu pemeriksaan langsung."},
+facts:["Warna merah pada pucuk berasal dari pigmen antosianin.","Dapat dibentuk menjadi bola, kerucut, atau pagar rapi.","Sering tertukar dengan kayu manis; aromanya berbeda."],
+safe:"Tidak ditetapkan sebagai tanaman beracun berat, tetapi jangan dikonsumsi atau dijadikan obat rumahan tanpa dasar ilmiah dan anjuran tenaga kesehatan."},
+{id:"lidah",cat:"Hias Daun",emoji:"🗡️",loc:"Lidah Mertua",sci:"Dracaena trifasciata",au:"(Prain) Mabb.",other:"Snake plant, mother-in-law's tongue; sinonim lama: Sansevieria trifasciata",fam:"Asparagaceae",gen:"Dracaena",
+cls:["Plantae","Magnoliophyta (Tracheophyta)","Liliopsida (monokotil)","Asparagales","Asparagaceae","Dracaena","D. trifasciata"],
+short:"Tanaman hias berdaun tegak seperti pedang, sangat tahan banting dan mudah dirawat.",
+desc:[["Gambaran umum","Tanaman hias sukulen berdaun tegak yang dulu dikenal sebagai Sansevieria trifasciata."],["Karakteristik","Menumpuk rumpun dari rimpang, tahan kekeringan."],["Daun","Tebal, kaku, memanjang runcing seperti pedang."],["Warna daun","Hijau tua dengan pola garis silang hijau muda; kultivar ‘Laurentii’ bertepi kuning."],["Batang","Rimpang (rhizome) di bawah tanah; daun muncul langsung dari rimpang."],["Akar","Serabut berasal dari rimpang."],["Bunga","Bunga kecil harum, putih kehijauan, jarang muncul pada tanaman pot."],["Pembeda","Daun tegak tebal bergaris silang; sangat toleran kekeringan."]],
+origin:[["Daerah asal","Afrika Barat tropis (perlu verifikasi rincian di POWO)."],["Habitat alami","Daerah kering berbatu dan semak."],["Persebaran sekarang","Dibudidayakan di seluruh dunia sebagai tanaman hias."],["Lingkungan cocok","Kering hingga lembap sedang, drainase sangat baik."],["Iklim","Tropis–subtropis hangat."]],
+ben:[["Ekologis","Rimpang menahan tanah di pot atau bedengan; tahan kondisi sulit."],["Fungsi taman","Hias daun di pot, border, lorong; aksen vertikal."],["Edukasi","Contoh tanaman sukulen yang efisien air (fotosintesis CAM)."],["Catatan","Klaim pemurni udara bersumber dari studi skala kecil; efeknya di ruang nyata terbatas, jadi tidak dijadikan klaim."]],
+grow:[["Pola","Tumbuh berumpun melalui rimpang."],["Kecepatan","Lambat–sedang."],["Kondisi optimal","Terang tidak langsung hingga sinar penuh, tanah porous."],["Ukuran dewasa (referensi)","Sekitar 30 cm–1,2 m tergantung kultivar. Perlu verifikasi."],["Faktor","Cahaya, kelembapan tanah (kelebihan air memperlambat), ukuran pot."]],
+care:{sun:"Toleran dari teduh sampai sinar penuh; terang tidak langsung paling aman. Teduh gelap membuat pertumbuhan lambat.",water:"Siram hanya saat media kering, kira-kira 1–2 minggu sekali; kurangi saat musim hujan. Kelebihan air penyebab utama busuk akar.",soil:"Media porous: campuran tanah, pasir, dan sekam/kompos kasar. Wajib drainase baik.",fert:"Pupuk ringan 1–2 kali saat musim tumbuh, NPK seimbang diencerkan; tidak perlu sering.",prune:"Potong daun tua, kering, atau rusak dari pangkal.",prop:"Pembagian rumpun (paling andal) atau stek daun. Stek daun pada kultivar bertepi kuning dapat kehilangan corak.",plant:"Gunakan pot berlubang, isi media porous, tanam setinggi leher rimpang, siram sedikit setelah tanam.",health:"Hama umum: kutu putih, tungau, siput. Gangguan: busuk akar/pangkal akibat media basah. Gejala awal: daun lunak, menguning, berbau. Cegah dengan drainase baik dan penyiraman jarang. Diagnosis tanaman taman perlu pemeriksaan langsung."},
+facts:["Menggunakan fotosintesis CAM sehingga hemat air.","Nama genus berubah dari Sansevieria ke Dracaena berdasarkan studi filogenetik.","Banyak kultivar: pendek berumpun hingga tinggi bertepi kuning."],
+safe:"Bagian tanaman mengandung saponin dan dapat menyebabkan mual atau iritasi bila tertelan oleh manusia, kucing, atau anjing. Jauhkan dari anak kecil dan hewan. Jangan dikonsumsi."},
+{id:"tapak",cat:"Hias Bunga",emoji:"🌸",loc:"Bunga Tapak Dara",sci:"Catharanthus roseus",au:"(L.) G.Don",other:"Madagascar periwinkle, vinca, kembang sari cina",fam:"Apocynaceae",gen:"Catharanthus",
+cls:["Plantae","Magnoliophyta (Tracheophyta)","Magnoliopsida","Gentianales","Apocynaceae","Catharanthus","C. roseus"],
+short:"Tanaman berbunga lima kelopak, berbunga hampir sepanjang tahun, namun mengandung alkaloid.",
+desc:[["Gambaran umum","Herba/semak kecil berbunga yang populer sebagai tanaman hias dan penutup tanah."],["Karakteristik","Tumbuh tegak sampai menyebar, berbunga terus-menerus di iklim hangat."],["Daun","Oval–lonjong, berhadapan, permukaan mengilap."],["Warna daun","Hijau tua mengilap."],["Batang","Herba hingga setengah berkayu di pangkal."],["Akar","Tunggang dengan akar cabang."],["Bunga","Lima kelopak pipih, merah muda, putih, atau ungu; bagian tengah sering berwarna lain."],["Pembeda","Bunga rata berbentuk kincir dan daun mengilap."]],
+origin:[["Daerah asal","Madagaskar."],["Habitat alami","Semak dan hutan kering terbuka."],["Persebaran sekarang","Naturalisasi dan dibudidayakan di banyak daerah tropis dan subtropis, termasuk Indonesia."],["Lingkungan cocok","Panas, terang, tanah berdrainase baik."],["Iklim","Tropis–subtropis hangat."]],
+ben:[["Ekologis","Bunga menarik kupu-kupu dan serangga penyerbuk."],["Fungsi taman","Hias bunga, border, pot gantung, penutup tanah rendah."],["Edukasi","Contoh tanaman dengan senyawa alkaloid yang secara industri diteliti untuk obat kanker, diolah di laboratorium farmasi, bukan untuk penggunaan rumahan."],["Catatan","Tidak ada klaim pengobatan; jangan dijadikan obat rumahan."]],
+grow:[["Pola","Tegak bercabang, semi menyebar."],["Kecepatan","Cepat."],["Kondisi optimal","Sinar penuh, suhu hangat, tanah porous."],["Ukuran dewasa (referensi)","Sekitar 30–90 cm. Perlu verifikasi."],["Faktor","Cahaya, drainase, curah hujan tinggi dapat menurunkan pembungaan."]],
+care:{sun:"Sinar matahari penuh agar berbunga lebat; teduh membuat bunga berkurang.",water:"Siram saat permukaan tanah mengering, sekitar 2–3 kali seminggu di kemarau. Hindari genangan.",soil:"Gembur, porous, subur sedang.",fert:"Pupuk NPK atau kompos ringan tiap 1–2 bulan; fosfor sedikit lebih tinggi membantu bunga.",prune:"Pangkas ujung dan buang bunga layu agar bercabang dan berbunga lagi.",prop:"Biji atau stek batang; biji dapat tumbuh sendiri bila bunga dibiarkan.",plant:"Tanam di pot/bedengan berdrainase, jarak sekitar 20–30 cm.",health:"Hama umum: kutu daun, kutu kebul, tungau. Gangguan: busuk akar, bercak daun saat terlalu basah. Gejala awal: daun menguning, layu padahal tanah basah. Cegah dengan drainase baik dan sirkulasi udara. Diagnosis tanaman taman perlu pemeriksaan langsung."},
+facts:["Alkaloid dari tanaman ini (vinkristin dan vinblastin) diekstrak industri untuk obat kemoterapi.","Bunganya terus muncul hampir sepanjang tahun di iklim hangat.","Menarik kupu-kupu."],
+safe:"⚠ Tanaman ini mengandung alkaloid. Jangan dikonsumsi. Jangan digunakan sebagai obat rumahan. Jauhkan dari anak kecil dan hewan. Cuci tangan setelah berkebun."},
+{id:"rumput",cat:"Penutup Tanah",emoji:"🌾",loc:"Rumput Jepang",sci:"Zoysia japonica",au:"Steud.",other:"Japanese lawn grass, Korean lawn grass",fam:"Poaceae",gen:"Zoysia",
+cls:["Plantae","Magnoliophyta (Tracheophyta)","Liliopsida (monokotil)","Poales","Poaceae","Zoysia","Z. japonica"],
+short:"Rumput halus pembentuk hamparan padat untuk penutup tanah dan lapangan taman.",
+desc:[["Gambaran umum","Rumput musim hangat berdaun kaku yang membentuk hamparan rapat."],["Karakteristik","Menyebar melalui stolon dan rimpang; tahan injakan sedang."],["Daun","Sempit, kaku, ujung runcing."],["Warna daun","Hijau, cenderung menguning saat kering atau dingin."],["Batang","Stolon dan rimpang menjalar."],["Akar","Serabut dan rimpang di bawah permukaan."],["Bunga","Perbungaan tandan kecil di tegakan tegak."],["Pembeda","Hamparan padat dan kaku dibanding rumput lain. Catatan: nama “rumput Jepang” di lapangan bisa merujuk jenis lain, jadi identifikasi di taman sekolah perlu diverifikasi."]],
+origin:[["Daerah asal","Asia Timur (Jepang, Korea, Tiongkok bagian timur) — verifikasi di POWO."],["Habitat alami","Padang rumput dan pesisir."],["Persebaran sekarang","Dibudidayakan di banyak negara sebagai rumput lanskap."],["Lingkungan cocok","Hangat dan cerah; tahan kekeringan sedang."],["Iklim","Hangat; toleran suhu bervariasi."]],
+ben:[["Ekologis","Menahan tanah dari erosi dan mengurangi debu; habitat serangga tanah."],["Fungsi taman","Penutup tanah, hamparan, jalur jalan."],["Edukasi","Contoh rumput monokotil dengan pertumbuhan melalui stolon dan rimpang."],["Catatan","Penutup tanah hidup menurunkan suhu permukaan dibanding tanah terbuka."]],
+grow:[["Pola","Menjalar melalui stolon dan rimpang membentuk hamparan."],["Kecepatan","Lambat–sedang."],["Kondisi optimal","Cahaya penuh, tanah gembur."],["Ukuran dewasa (referensi)","Tinggi rendah; dijaga pemotongan 2,5–5 cm. Perlu verifikasi."],["Faktor","Cahaya, pemotongan, pemadatan tanah, air."]],
+care:{sun:"Sinar matahari penuh; teduh ringan masih toleran tetapi hamparan menipis.",water:"Siram pagi/sore tiap 1–2 hari saat awal tanam, lalu 2–3 kali seminggu saat kemarau.",soil:"Gembur, drainase baik, pH netral kira-kira.",fert:"Pupuk nitrogen atau NPK dosis sesuai label tiap 2–3 bulan; tebarkan merata lalu siram.",prune:"Potong rutin pada tinggi 2,5–5 cm agar padat.",prop:"Potongan hamparan (turf), plug, atau stolon.",plant:"Ratakan tanah, gemburkan, tanam potongan rapat, tekan ringan, siram.",health:"Hama umum: ulat grayak, uret (grub). Gangguan: jamur bercak (brown patch), karat. Gejala awal: bercak coklat melingkar, hamparan menipis. Cegah dengan penyiraman pagi, drainase, dan tidak memotong terlalu pendek. Diagnosis tanaman taman perlu pemeriksaan langsung."},
+facts:["Menyebar melalui stolon dan rimpang membentuk hamparan padat.","Rumput musim hangat; pertumbuhan terbaik di cuaca panas.","Nama umumnya dapat merujuk jenis rumput berbeda."],
+safe:"Umumnya berisiko rendah, tetapi jangan dikonsumsi. Hati-hati pestisida atau pupuk pada hamparan yang sering diinjak anak dan hewan."}
+];
+const SEC={sun:["☀️","Sunlight"],water:["💧","Watering"],soil:["🪴","Soil"],fert:["🧪","Fertilizing"],prune:["✂️","Pruning"],prop:["🌱","Propagation"],health:["🩺","Plant Health"]};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const cache={};
+function imgs(p){
+ if(cache[p.id])return cache[p.id];
+ const u="https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=14&gsrsearch="+encodeURIComponent(p.sci)+"&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=800";
+ return cache[p.id]=fetch(u).then(r=>r.json()).then(d=>{
+  const pg=Object.values((d.query||{}).pages||{}).sort((a,b)=>a.index-b.index);
+  return pg.filter(x=>x.imageinfo&&/\.(jpe?g|png|webp)$/i.test(x.title)&&x.title.toLowerCase().includes(p.gen.toLowerCase())).slice(0,6).map(x=>{const i=x.imageinfo[0],m=i.extmetadata||{};
+   return{src:i.thumburl||i.url,page:i.descriptionurl,t:x.title.replace(/^File:/,""),lic:(m.LicenseShortName||{}).value||"lihat sumber",by:((m.Artist||{}).value||"").replace(/<[^>]*>/g,"").slice(0,60)||"Wikimedia Commons"}});
+ }).catch(()=>[]);
+}
+function setImg(box,p,i){imgs(p).then(a=>{if(!a[i||0])return;const im=new Image();im.alt="Foto referensi "+p.loc+" ("+p.sci+")";im.loading="lazy";im.onload=()=>{box.innerHTML="";box.appendChild(im)};im.src=a[i||0].src})}
+// collection
+let cat="Semua";
+const cats=["Semua",...new Set(P.map(p=>p.cat))];
+$("#chips").innerHTML=cats.map(c=>`<button class="chip${c==="Semua"?" on":""}" data-c="${c}">${c}</button>`).join("");
+function render(){
+ const q=$("#q").value.toLowerCase().trim();
+ const L=P.filter(p=>(cat==="Semua"||p.cat===cat)&&(p.loc+" "+p.sci+" "+p.other).toLowerCase().includes(q));
+ $("#grid").innerHTML=L.map(p=>`<button class="card rv in" data-id="${p.id}" aria-label="Buka detail ${p.loc}"><div class="ph" id="ph-${p.id}">${p.emoji}</div><div class="cb"><h3>${p.loc}</h3><em>${p.sci}</em><p>${p.short}</p><span class="more">Explore Details →</span></div></button>`).join("");
+ $("#empty").style.display=L.length?"none":"block";
+ L.forEach(p=>setImg($("#ph-"+p.id),p));
+}
+$("#chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.dataset.c;$$("#chips .chip").forEach(x=>x.classList.toggle("on",x===b));render()};
+$("#q").oninput=render;
+$("#grid").onclick=e=>{const c=e.target.closest(".card");if(c)openM(c.dataset.id)};
+// modal
+let last;
+function dl(a){return `<div class="dl">${a.map(x=>`<p><b>${x[0]}</b>${x[1]}</p>`).join("")}</div>`}
+function openM(id){
+ const p=P.find(x=>x.id===id);last=document.activeElement;
+ const idt=[["Nama lokal",p.loc],["Nama ilmiah",p.sci+" "+p.au],["Nama lain",p.other],["Kategori",p.cat],["Famili",p.fam],["Genus",p.gen],["Spesies",p.cls[6]],["Usia di taman","Belum diukur di lokasi taman"],["Tinggi di taman","Belum diukur di lokasi taman"],["Lokasi","Area Ruang PIPAS"]];
+ const K=["Kingdom","Divisi","Kelas","Ordo","Famili","Genus","Spesies"];
+ const S=(n,t,b,o)=>`<details${o?" open":""}><summary>${n} — ${t}</summary>${b}</details>`;
+ $("#mb").innerHTML=`<button class="x" aria-label="Tutup detail">✕</button><div class="mh"><p class="eyebrow">${p.cat}</p><h2 id="mt">${p.loc}</h2><p class="sci">${p.sci} ${p.au}</p><p>${p.short}</p></div><div class="mc">
+ ${S("01","PLANT IDENTITY",dl(idt),1)}
+ ${S("02","BOTANICAL CLASSIFICATION",dl(K.map((k,i)=>[k,p.cls[i]])))}
+ ${S("03","PLANT DESCRIPTION",dl(p.desc))}
+ ${S("04","ORIGIN & HABITAT",dl(p.origin))}
+ ${S("05","BENEFITS & ECOLOGICAL ROLE",dl(p.ben))}
+ ${S("06","GROWTH CHARACTERISTICS",dl(p.grow))}
+ ${S("07","PLANT CARE GUIDE",dl([["Sinar matahari",p.care.sun],["Air",p.care.water],["Tanah & drainase",p.care.soil],["Pupuk",p.care.fert],["Pemangkasan",p.care.prune],["Perbanyakan",p.care.prop],["Cara menanam",p.care.plant]]))}
+ ${S("08","PESTS & PLANT HEALTH",dl([["Hama, gangguan & pencegahan",p.care.health]]))}
+ ${S("09","INTERESTING FACTS",`<div class="dl">${p.facts.map(f=>`<p>🌟 ${f}</p>`).join("")}</div>`)}
+ ${S("10","SAFETY INFORMATION",`<div class="warn">${p.safe}</div>`)}
+ ${S("★","PHOTO GALLERY",`<div class="gal" id="gal"><p class="note">Memuat foto…</p></div><p class="note">Foto referensi spesies dari Wikimedia Commons, bukan dokumentasi tanaman taman sekolah.</p>`,1)}
+ <p class="note" style="padding-top:14px">Sumber rujukan yang disarankan untuk verifikasi: <a href="https://powo.science.kew.org/" target="_blank" rel="noopener">Kew POWO</a> · <a href="https://www.gbif.org/" target="_blank" rel="noopener">GBIF</a> · <a href="https://www.worldfloraonline.org/" target="_blank" rel="noopener">World Flora Online</a></p></div>`;
+ const m=$("#modal");m.classList.add("open");m.scrollTop=0;document.body.style.overflow="hidden";$(".x").focus();
+ imgs(p).then(a=>{$("#gal").innerHTML=a.length?a.map(i=>`<figure><a href="${i.page}" target="_blank" rel="noopener"><img src="${i.src}" alt="Foto referensi ${p.loc}" loading="lazy" onerror="this.style.display='none'"></a><figcaption>${esc(i.by)} · ${esc(i.lic)}<br><a href="${i.page}" target="_blank" rel="noopener">Sumber</a></figcaption></figure>`).join(""):`<p class="note">Foto tidak dapat dimuat (offline atau sumber tidak tersedia). Informasi di atas tetap dapat dibaca.</p>`});
+}
+function closeM(){$("#modal").classList.remove("open");document.body.style.overflow="";if(last)last.focus()}
+$("#modal").onclick=e=>{if(e.target.id==="modal"||e.target.closest(".x"))closeM()};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeM()});
+// care
+let cp=P[0].id,ck="sun";
+$("#cs").innerHTML=P.map(p=>`<button class="chip" data-p="${p.id}">${p.loc}</button>`).join("");
+$("#ct").innerHTML=Object.entries(SEC).map(([k,v])=>`<button class="chip" data-k="${k}">${v[0]} ${v[1]}</button>`).join("");
+function renderCare(){
+ const p=P.find(x=>x.id===cp);
+ $$("#cs .chip").forEach(b=>b.classList.toggle("on",b.dataset.p===cp));
+ $$("#ct .chip").forEach(b=>b.classList.toggle("on",b.dataset.k===ck));
+ $("#cg").innerHTML=`<div class="ci"><h3>${SEC[ck][0]} ${SEC[ck][1]}</h3><p><b>${p.loc}</b></p><p>${p.care[ck]}</p></div><div class="ci"><h3>🪴 Cara menanam</h3><p>${p.care.plant}</p></div>`;
+}
+$("#cs").onclick=e=>{const b=e.target.closest(".chip");if(b){cp=b.dataset.p;renderCare()}};
+$("#ct").onclick=e=>{const b=e.target.closest(".chip");if(b){ck=b.dataset.k;renderCare()}};
+// ui
+$("#bg").onclick=()=>{const o=$("#lk").classList.toggle("open");$("#bg").setAttribute("aria-expanded",o)};
+$("#lk").onclick=e=>{if(e.target.tagName==="A")$("#lk").classList.remove("open")};
+$("#top").onclick=()=>scrollTo({top:0});
+addEventListener("scroll",()=>$("#top").classList.toggle("show",scrollY>600),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+$$(".rv").forEach(x=>io.observe(x));
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const t=+e.target.dataset.c,rm=matchMedia("(prefers-reduced-motion:reduce)").matches;if(rm){e.target.textContent=t;return}let n=0;const s=setInterval(()=>{e.target.textContent=++n;if(n>=t)clearInterval(s)},120)}),{threshold:.6});
+$$("[data-c].n").forEach(x=>co.observe(x));
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$(".links a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+$$("header[id],section[id]").forEach(x=>so.observe(x));
+render();renderCare();setImg($("#heroImg"),P[1],0);
+</script>
+</body>
+</html>
